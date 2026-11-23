@@ -20,24 +20,34 @@
 
 ## Первая практическая работа
 
+### Тема 1.1. Организация и репозиторий
+
 Создана [организация monin-1-lab](https://github.com/monin-1-lab) и опубликован репозиторий с описанием и эмблемой проекта. [Первый коммит](https://github.com/monin-1-lab/monin-1/commit/6ac316b28a799d09056a96aaf2812c7431f35388) содержит README и изображение эмблемы.
 
-## Вторая практическая работа
+### Тема 1.2. Документация в Wiki
 
 - [Начало работы](https://github.com/monin-1-lab/monin-1/wiki/Начало-работы) — получение локальной копии проекта.
 - [Окружение для разработки системы](https://github.com/monin-1-lab/monin-1/wiki/Окружение-для-разработки-системы) — конфигурация учебного стенда.
 - [Документация](https://github.com/monin-1-lab/Docs/wiki) — состав команды и календарь проекта.
 
-## Третья практическая работа
+## Вторая практическая работа
+
+### Тема 2.0. Подготовка тестовых данных
 
 [Unlimited Parts](https://github.com/monin-1-lab/Unlimited-Parts) — учебный стенд интернет-магазина автозапчастей. В [Issues](https://github.com/monin-1-lab/Unlimited-Parts/issues?q=is%3Aissue) собраны требования, задачи и ошибки из шаблона Microsoft Parts Unlimited. Итерации проекта представлены [шестью спринтами](https://github.com/monin-1-lab/Unlimited-Parts/milestones).
 
 [Тест-план](https://github.com/monin-1-lab/Unlimited-Parts/blob/main/test-plan.md) содержит 71 тест-кейс и 12 наборов. Генератор собран для Windows x64 с помощью [.NET 8 и GitHub Actions](https://github.com/monin-1-lab/Unlimited-Parts/actions/runs/45098574431).
 
-## Четвёртая практическая работа
+### Тема 2.1. Планирование спринта
 
 Команда PUL-Web планирует раздел «Обучение продуктам». В [эпике](https://github.com/monin-1-lab/Unlimited-Parts/issues/88) объединены функциональность, три пользовательские истории и две задачи. В [плане Sprint 2](https://github.com/monin-1-lab/Unlimited-Parts/blob/main/planning/sprint-2.md) приведены первоначальные и уточнённые оценки. При ёмкости 8 ч две задачи требуют 11 ч.
 
-## Пятая практическая работа
+### Тема 2.2. Канбан и мониторинг
 
 На [канбан-доске PUL-Web](https://github.com/orgs/monin-1-lab/projects/2/views/1) видны обычная и ускоренная дорожки, стадии QA и лимит незавершённой работы. [Панель «Обучение продукту»](https://github.com/monin-1-lab/Unlimited-Parts/blob/main/planning/README.md) показывает Effort, ёмкость и распределение веб-задач по исполнителям. В [истории новых учебников](https://github.com/monin-1-lab/Unlimited-Parts/issues/90) указан внешний Ticket ID `PUG-1234`.
+
+## Третья практическая работа
+
+### Тема 3. Управление календарём и графиками поставок решений
+
+В проекте [«Поставка Веб-приложения»](https://github.com/orgs/monin-1-lab/projects/3/views/1) объединены истории интернет-магазина и команды External integrations. В [календаре команд](https://github.com/monin-1-lab/Unlimited-Parts/blob/main/delivery/README.md) приведены сроки двух внешних итераций и изменения плана. Источник данных для отслеживания посылок запланирован на итерацию 50, а зависящая от него история — на Sprint 4.

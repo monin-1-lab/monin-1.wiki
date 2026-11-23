@@ -33,3 +33,11 @@
 [Unlimited Parts](https://github.com/monin-1-lab/Unlimited-Parts) — учебный стенд интернет-магазина автозапчастей. В [Issues](https://github.com/monin-1-lab/Unlimited-Parts/issues?q=is%3Aissue) собраны требования, задачи и ошибки из шаблона Microsoft Parts Unlimited. Итерации проекта представлены [шестью спринтами](https://github.com/monin-1-lab/Unlimited-Parts/milestones).
 
 [Тест-план](https://github.com/monin-1-lab/Unlimited-Parts/blob/main/test-plan.md) содержит 71 тест-кейс и 12 наборов. Генератор собран для Windows x64 с помощью [.NET 8 и GitHub Actions](https://github.com/monin-1-lab/Unlimited-Parts/actions/runs/45098574431).
+
+## Четвёртая практическая работа
+
+Команда PUL-Web планирует раздел «Обучение продуктам». В [эпике](https://github.com/monin-1-lab/Unlimited-Parts/issues/88) объединены функциональность, три пользовательские истории и две задачи. В [плане Sprint 2](https://github.com/monin-1-lab/Unlimited-Parts/blob/main/planning/sprint-2.md) приведены первоначальные и уточнённые оценки. При ёмкости 8 ч две задачи требуют 11 ч.
+
+## Пятая практическая работа
+
+На [канбан-доске PUL-Web](https://github.com/orgs/monin-1-lab/projects/2/views/1) видны обычная и ускоренная дорожки, стадии QA и лимит незавершённой работы. [Панель «Обучение продукту»](https://github.com/monin-1-lab/Unlimited-Parts/blob/main/planning/README.md) показывает Effort, ёмкость и распределение веб-задач по исполнителям. В [истории новых учебников](https://github.com/monin-1-lab/Unlimited-Parts/issues/90) указан внешний Ticket ID `PUG-1234`.

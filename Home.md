@@ -27,3 +27,9 @@
 - [Начало работы](https://github.com/monin-1-lab/monin-1/wiki/Начало-работы) — получение локальной копии проекта.
 - [Окружение для разработки системы](https://github.com/monin-1-lab/monin-1/wiki/Окружение-для-разработки-системы) — конфигурация учебного стенда.
 - [Документация](https://github.com/monin-1-lab/Docs/wiki) — состав команды и календарь проекта.
+
+## Третья практическая работа
+
+[Unlimited Parts](https://github.com/monin-1-lab/Unlimited-Parts) — учебный стенд интернет-магазина автозапчастей. В [Issues](https://github.com/monin-1-lab/Unlimited-Parts/issues?q=is%3Aissue) собраны требования, задачи и ошибки из шаблона Microsoft Parts Unlimited. Итерации проекта представлены [шестью спринтами](https://github.com/monin-1-lab/Unlimited-Parts/milestones).
+
+[Тест-план](https://github.com/monin-1-lab/Unlimited-Parts/blob/main/test-plan.md) содержит 71 тест-кейс и 12 наборов. Генератор собран для Windows x64 с помощью [.NET 8 и GitHub Actions](https://github.com/monin-1-lab/Unlimited-Parts/actions/runs/45098574431).

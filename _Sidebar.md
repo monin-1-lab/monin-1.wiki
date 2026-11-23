@@ -1,3 +1,4 @@
 - [Домашняя](https://github.com/monin-1-lab/monin-1/wiki)
-  - [Начало работы](https://github.com/monin-1-lab/monin-1/wiki/Начало-работы)
-    - [Окружение для разработки системы](https://github.com/monin-1-lab/monin-1/wiki/Окружение-для-разработки-системы)
+- [Начало работы](https://github.com/monin-1-lab/monin-1/wiki/Начало-работы)
+  - [Окружение для разработки системы](https://github.com/monin-1-lab/monin-1/wiki/Окружение-для-разработки-системы)
+- [Документация](https://github.com/monin-1-lab/Docs/wiki)

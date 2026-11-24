@@ -51,3 +51,27 @@
 ### Тема 3. Управление календарём и графиками поставок решений
 
 В проекте [«Поставка Веб-приложения»](https://github.com/orgs/monin-1-lab/projects/3/views/1) объединены истории интернет-магазина и команды External integrations. В [календаре команд](https://github.com/monin-1-lab/Unlimited-Parts/blob/main/delivery/README.md) приведены сроки двух внешних итераций и изменения плана. Источник данных для отслеживания посылок запланирован на итерацию 50, а зависящая от него история — на Sprint 4.
+
+## Четвёртая практическая работа
+
+### Тема 4.0. Настройка среды сборки
+
+Для сборки магазина Parts Unlimited выбран временный Windows-агент GitHub Actions с образом `windows-2022`. Каждое задание получает отдельную машину. В [определении конвейера](https://github.com/monin-1-lab/Unlimited-Parts/blob/main/.github/workflows/store-ci.yml) настроены получение исходного кода, восстановление пакетов NuGet и сборка MSBuild в режиме Release с целевой платформой .NET Framework 4.8. Параметры агента и версии инструментов доступны в [журнале сборки](https://github.com/monin-1-lab/Unlimited-Parts/actions/runs/45475943085/job/138736086627) в шаге Inspect Windows runner and restore packages.
+
+### Тема 4.1. Непрерывная интеграция
+
+Конвейер [Parts Unlimited CI-CD](https://github.com/monin-1-lab/Unlimited-Parts/actions/workflows/store-ci.yml) автоматически запускается при изменении приложения или YAML-файла в ветке main, также доступен ручной запуск через Run workflow. Этап Build and test собирает сайт и запускает его модульные тесты. [Первый запуск](https://github.com/monin-1-lab/Unlimited-Parts/actions/runs/45475698129) завершился со статусом Success, все 14 тестов прошли успешно.
+
+Для проверки автоматического запуска изменён заголовок [главной страницы магазина](https://github.com/monin-1-lab/Unlimited-Parts/blob/main/app/src/PartsUnlimitedWebsite/Views/Home/Index.cshtml) с Home Page на Parts Unlimited | Auto Parts Catalog. [Коммит изменения](https://github.com/monin-1-lab/Unlimited-Parts/commit/e21adbb91b34c9db7788ca86b07fe2a75e290966) автоматически вызвал [второй успешный запуск](https://github.com/monin-1-lab/Unlimited-Parts/actions/runs/45475943085), в котором также прошли все 14 тестов.
+
+### Тема 4.2. Конвейер CI/CD как код YAML
+
+В [YAML-файле](https://github.com/monin-1-lab/Unlimited-Parts/blob/main/.github/workflows/store-ci.yml) описаны два связанных задания. После Build and test задание Deploy to temporary IIS Express скачивает собранный артефакт и развёртывает сайт с SQL Server LocalDB на отдельном временном Windows-стенде. Для подключения к базе используется DefaultConnectionString. [Журнал развёртывания](https://github.com/monin-1-lab/Unlimited-Parts/actions/runs/45475943085/job/138736727299) и сводка запуска подтверждают HTTP 200 и обновлённый заголовок витрины.
+
+В [артефактах успешного запуска](https://github.com/monin-1-lab/Unlimited-Parts/actions/runs/45475943085#artifacts) сохранены результаты работы.
+
+- [store-website](https://github.com/monin-1-lab/Unlimited-Parts/actions/runs/45475943085/artifacts/14959710850) — готовые к публикации файлы магазина.
+- [test-results](https://github.com/monin-1-lab/Unlimited-Parts/actions/runs/45475943085/artifacts/14960445416) — отчёт TRX с результатами модульных тестов.
+- [storefront-response](https://github.com/monin-1-lab/Unlimited-Parts/actions/runs/45475943085/artifacts/14958804051) — HTML главной страницы, полученный после развёртывания.
+
+Учебный стенд работает во время выполнения задания. После проверки IIS Express завершается, а результат проверки сохраняется в сводке и артефактах GitHub Actions.
